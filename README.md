@@ -24,8 +24,10 @@ pointforge/
 ├── backend/
 │   └── main.py          # FastAPI application
 ├── static/
+│   ├── modules/         # ES Modules (api, map, state, ui, loader)
 │   ├── index.html       # Frontend UI
-│   └── app.js           # Frontend Logic
+│   └── app.js           # Main Entry Point
+├── requirements.txt     # Python dependencies
 └── README.md
 ```
 
